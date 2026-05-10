@@ -43,30 +43,28 @@ Prøv ut noen av operatorene vi så på i forrige forelesning:
 Skriv noen eksempler der du tester disse operatorene.
 ******************************************************************************/
 
-let a = 5;
-let b = 2;
+let a = 10;
+let b = 4;
 
 console.log(a + b);
 console.log(a - b);
-console.log(a * b);
 console.log(a / b);
-console.log(a ** b);
+console.log(a * b);
 
-let x = 8;
-let y = 14;
+let number = 10;
 
-console.log(x > y);
-console.log(x < y);
-console.log(x == y);
-console.log(x >= y);
-console.log(x <= y);
+number++;
+console.log(number);
 
-let hasLicense = true;
-let hasPermit = false;
+number--;
 
-console.log(hasLicense && hasPermit);
-console.log(hasLicense || hasPermit);
-console.log(hasLicense);
+console.log(number);
+
+number += 5;
+console.log(number);
+
+number -= 2;
+console.log(number);
 
 /******************************************************************************
 OPPGAVE 4
@@ -128,6 +126,6 @@ const userMale = false;
 
 // Skriv koden for oppgave 5 her
 
-const userGender = userMale ? "Mr." : "Mrs.";
+const userTitle = userMale ? "Mr." : "Mrs.";
 
-console.log(userGender);
+console.log(userTitle);
